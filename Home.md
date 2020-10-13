@@ -4,4 +4,5 @@ In this assignment, we were tasked with making use of the FourSquare API to find
 I thought that this background image invoked the feeling of food without distracting from the text that would be displayed.<br/><br/>
 Next, we were tasked with using APIs to find both recipes and nearby restaurants based off of a food item that we search along with a city name in the search bar. Here is the relevant code I changed based off the template code we were given: ![reicpe.ts](https://github.com/JimmyBlundell/490-web-6/blob/master/images/images/recipe-component.png)<br/>
 Here, you see I simply make a get request with the user input and return the restaurants through the API provided, and do the same for the Recipes. Here is the resulting page when I search for Kansas City and Austin respectively: ![kc](https://github.com/JimmyBlundell/490-web-6/blob/master/images/images/search-kc.png)<br/>![austin](https://github.com/JimmyBlundell/490-web-6/blob/master/images/images/search-austin.png)<br/><br/>
-As expected, the recipes stay the same regardless of location, but the restaurants will stay local to the area the user selects.
+As expected, the recipes stay the same regardless of location, but the restaurants will stay local to the area the user selects.<br/><br/>
+Last but not least, a brief video covering the ICP :) - https://youtu.be/08w7UvhbsNs
